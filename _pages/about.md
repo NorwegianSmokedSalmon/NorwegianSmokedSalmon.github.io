@@ -52,6 +52,18 @@ I am actively seeking collaborators to work together with, focusing on **World A
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027 Underreview</div><img src='images/prism.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[PrismWAM: Decoupling State Representations in World Action Models](https://arxiv.org/pdf/2610.26564)
+
+Tianyu Xin,\*, Wanqi Zhong,\*, Bowen Hu, Zhangchi Guo,  **Lijie Wang**, Yiming Wang, Haoran Liao, Heyang Yu, Xiaoyu Tian, Zhiding Yu, Yiming Li\†
+
+[**Project**](https://prism-wam.github.io/) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- Physical Representations in World-Action Models.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">T-ASE 2026 $\&$ IROS 2027</div><img src='images/tmech.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -112,14 +124,14 @@ Jiarui Zhang, Chengyong Lei, Chengjiang Dai, Kenghou Hoi, **Lijie Wang**, Zhicha
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">RA-L Underreview</div><img src='images/fall_recovery.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026 RA-L </div><img src='images/fall_recovery.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[Agile Fall Recovery for Quadrotors with Bidirectional Thrust via Reinforcement Learning](https://arxiv.org/pdf/2606.16513)
+[Agile Fall Recovery for Quadrotors with Bidirectional Thrust via Reinforcement Learning](https://ieeexplore.ieee.org/abstract/document/11743847/)
 
 Anke Zhao, Yuhang Zhong, Kenghou Hoi, Junyu Mou, Junjie Wang, **Lijie Wang**, Jialiang Hou, Fei Gao
 
-[**Project**](https://arxiv.org/pdf/2606.16513) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+[**Project**](https://ieeexplore.ieee.org/abstract/document/11743847/) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - End-to-end Fall Recovery from Any Initial Poses via Reinforcement Learning.
 </div>
 </div>
