@@ -190,17 +190,22 @@ Zifei Wu, **Lijie Wang**, Zhe Yang, Shijie Yang, Liang Wang, Haoran Fu, Yinliang
 
 
 # ✏️ Academic services
-- Reviewer of T-RO, RSS, CVPR, RA-L, ICRA, Iros.
+- Reviewer of T-RO, RSS, CVPR, RA-L, ICRA, IROS.
 
 # 🎖 Honors and Awards
-- *2024.12* , Scholarship of <a href='https://cn.a4x.io/'>a4x<strong><span id='total_cit'></span></strong></a>.
+
+- *2026.12* , Ordos academic rising stars.
+- *2026.10* , National scholarship.
 - *2025.3* , Ordos academic rising stars.
+- *2024.12* , Scholarship of <a href='https://cn.a4x.io/'>a4x<strong><span id='total_cit'></span></strong></a>.
+
 
 # 📖 Educations
 - *2021.09 - 2025.06*, B.Eng. in Robotics Engineering at Zhejiang University with an honor degree at Chu Kochen Honor College.
 - *2025.09 - 2028.06*, M.Sc. in Control Engineering at Zhejiang University.
 
 # 💬 Competitions
+- *2026.05*, championship in the small size league at the Robocup Zhejiang series, Ningbo. 
 - *2024.07*, the second place in the small size league at the Robocup international competition in Eindhoven, the Netherlands. 
 - *2024.05*, two championships in the small size league in the Robocup China Series in Quanzhou, Fujian.
 - *2024.03*, the third place in the small size league in the Robocup Japan Open.
