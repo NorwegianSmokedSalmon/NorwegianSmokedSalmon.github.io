@@ -17,30 +17,56 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently a second-year master's student majoring in robotics at Zhejiang University, under the supervision of <a href='https://scholar.google.com/citations?hl=en&user=4RObDv0AAAAJ&view_op=list_works&sortby=pubdate'>Pro. Fei Gao<strong><span id='total_cit'></span></strong></a>. Also, I am fortunate to collaborate with <a href='https://scholar.google.com/citations?hl=en&user=DvrngV4AAAAJ'>Pro. Xieyuanli Chen<strong><span id='total_cit'></span></strong></a>. My research interests now lie in World Model, Manipulation, 3D Geometry and diffusion policy, specially focusing on Physics Modeling in Real World. Previously, I studied Multi-Sensor Fusion and Robot Mapping with a concentration on Multi-Session Mapping and LiDAR Visual Fusion.
+I am currently a second-year master's student majoring in robotics at Zhejiang University, under the supervision of <a href='https://scholar.google.com/citations?hl=en&user=4RObDv0AAAAJ&view_op=list_works&sortby=pubdate'>Pro. Fei Gao<strong><span id='total_cit'></span></strong></a>. Also, I am fortunate to be advised by <a href='https://scholar.google.com/citations?hl=en&user=DvrngV4AAAAJ'>Pro. Xieyuanli Chen<strong><span id='total_cit'></span></strong></a> at NUDT. My research interests now lie in Agentic Manipulation and Distillation. Previously, I studied Multi-Sensor Fusion and Robot Mapping with a concentration on Multi-Session Mapping and LiDAR Visual Fusion.
 
 I obtained my Bachelor Degree of Engineering majoring in **Robotics Engineering** with an honor degree at **Chu Kochen Honors College**, **Zhejiang University** in 2025.
 During my undergraduate years, I participate in research and competitions, closely collaborating with <a href='https://scholar.google.com/citations?user=tpOOC4zBfZ8C&hl=en'>Pro. Yu Zhang<strong><span id='total_cit'></span></strong></a>, <a href='https://scholar.google.com/citations?hl=en&user=1hI9bqUAAAAJ'>Pro. Rong Xiong<strong><span id='total_cit'></span></strong></a>, and <a href='https://scholar.google.com/citations?user=N543LSoAAAAJ&hl=en'>Pro. Yue Wang<strong><span id='total_cit'></span></strong></a>. In competitions, I'm the team leader of <a href='https://github.com/ZJUNlict'>ZJUNlict<strong><span id='total_cit'></span></strong></a>, Zhejiang University's team in the <a href='https://ssl.robocup.org/'>RoboCup Soccer Small Size League (SSL)<strong><span id='total_cit'></span></strong></a> from 2024 to 2025, and work as a mentor in 2026. As a core member, I have worked with the team to achieve multiple awards.
 
-I am actively seeking collaborators to work together with, focusing on **World Action Model**, **World Model**, **3D Geometry** and **Embodied AI**. Also, if you want LiDAR Mapping topics, feel free to email me.
+I am actively seeking collaborators to work together with, focusing on **Agentic**, **Distillation**, **Manipulation** and **3D Geometry**. Also, if you want LiDAR Mapping topics, feel free to email me.
 
 <span style="color: red; font-weight: bold;">Open to both Ph.D. opportunities and industry positions.</span>
 
-# 🔥 News
-- *2026.06*: &nbsp;🎉🎉 Our paper LEMON-Mapping is accepted to T-ASE.
-- *2026.06*: &nbsp;🎉🎉 Our paper "High-Speed Vision-Based Flight in Clutter with Safety-Shielded Reinforcement Learning" is accepted to RA-L.
-- *2026.05*: &nbsp;🎉🎉 I won the Zhejiang Provincial Competition championship as the mentor of ZJUNlict.
-- *2026.02*: &nbsp;🎉🎉 Our paper LiDAR-VGGT is accepted to 2026 RA-L!
-- *2026.02*: &nbsp;🎉🎉 The firstly proposed color point cloud evaluation tool from RISED is open-sourced [**repo**](https://github.com/changjianjiang01/RISED).
-- *2025.02*: &nbsp;🎉🎉 Our paper RISED is accepted to 2025 ICRA!
-- *2024.07*: &nbsp;🎉🎉 We win the second place in the small size league at the Robocup international competition in Eindhoven, the Netherlands!
-- *2024.05*: &nbsp;🎉🎉 We win two championships in the small size league in the Robocup China Series in Quanzhou, Fujian!
-- *2024.03*: &nbsp;🎉🎉 We win the third place in the small size league in the Robocup Japan Open!
 
 # 📝 Publications 
 **\* denotes equal contribution.**
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027 Underreview</div><img src='images/ICLR.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2027 Underreview</div><img src='images/Second_Nature.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent]()
+
+**Lijie Wang**\*, Yiming Wang\*, Xiaoyu Wang\*, Zheng Lu\*, Zhengbo Zhang, Yi Xiong, Yizhou Hong, Chenqing Wang, Fan Yang, Wei Shan
+
+[**Project**](...) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- Robot use-agent distillation.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">RSS 2027 Underreview</div><img src='images/LEMON-BA.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Slow to Solve, Hard to Determine: One Coarse Operator for Multi-Session LiDAR Bundle Adjustment (LEMON-BA)]()
+
+**Lijie Wang**, Xiaoyi Zhong, Kenghou Hoi, Qianhao Wang, Fei Gao
+
+[**Project**](...) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- Efficient multi-session LiDAR global bundle adjustment.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">T-RO 2027 Underreview</div><img src='images/DIVE-Mapping.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping (LEMON-Mapping++)]()
+
+Xiaoyi Zhong\*, **Lijie Wang**\*, Xieyuanli Chen, Yuxin Fan, Shuhang Ji, Kenghou Hoi, Qianhao Wang, Jialiang Hou, Fei Gao
+
+[**Project**](https://github.com/zxyzhong/DIVE-Mapping) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- Complete multi-session/robot LiDAR Mapping system.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027 Reject</div><img src='images/ICLR.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Acting in Meters: Learning Metric Interactions for Precise Robotic Manipulation]()
@@ -52,7 +78,7 @@ I am actively seeking collaborators to work together with, focusing on **World A
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027 Underreview</div><img src='images/prism.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/prism.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [PrismWAM: Decoupling State Representations in World Action Models](https://arxiv.org/pdf/2610.26564)
@@ -64,27 +90,27 @@ Tianyu Xin,\*, Wanqi Zhong,\*, Bowen Hu, Zhangchi Guo,  **Lijie Wang**, Yiming W
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">T-ASE 2026 $\&$ IROS 2027</div><img src='images/tmech.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">T-ASE 2026 $\&$ IROS 2027</div><img src='images/tmech.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[🍋🍋LEMON-Mapping: Loop-Enhanced Large-Scale Multi-Session Point Cloud Merging and Optimization for Globally Consistent Mapping](https://www.arxiv.org/abs/2505.10018)
+[🍋🍋LEMON-Mapping: Loop-Enhanced Large-Scale Multi-Session Point Cloud Merging and Optimization for Globally Consistent Mapping](https://ieeexplore.ieee.org/abstract/document/11593811)
 
 **Lijie Wang**, Xiaoyi Zhong, Ziyi Xu, Kaixin Chai, Anke Zhao, Tianyu Zhao, Changjian Jiang, Qianhao Wang, Fei Gao
 
-[**Project**](https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=ZS1QXCIAAAAJ&citation_for_view=ZS1QXCIAAAAJ:9yKSN-GCB0IC) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+[**github**](https://github.com/NorwegianSmokedSalmon/LEMONMapping) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - A multi-robot point cloud map fusion and optimization system that can generate locally accurate and globally consistent multi-robot maps, effectively eliminating blur and divergence of the map.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">RA-L 2026 $\&$ ICRA 2027</div><img src='images/lidarvggt.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">RA-L 2026 $\&$ ICRA 2027</div><img src='images/lidarvggt.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [LiDAR-VGGT: Cross-Modal Coarse-to-Fine Fusion for Globally
-Consistent and Metric-Scale Dense Mapping](https://arxiv.org/abs/2511.01186)
+Consistent and Metric-Scale Dense Mapping](https://ieeexplore.ieee.org/abstract/document/11399876)
 
 **Lijie Wang**, Lianjie Guo, Ziyi Xu, Qianhao Wang, Fei Gao, Xieyuanli Chen
 
-[**Project**](https://github.com/NorwegianSmokedSalmon/Color-Map-Evaluation) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+[**github**](https://github.com/NorwegianSmokedSalmon/LiDAR-VGGT) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - A novel framework that integrates LiDAR with VGGT to achieve large-scale, dense, metric-accurate, and globally consistent reconstruction.
 </div>
 </div>
@@ -101,7 +127,7 @@ Changjian Jiang\*, **Lijie Wang**\*, Zeyu Wan, Ruilan Gao, Yue Wang, Rong Xiong,
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027 Underreview</div><img src='images/layerroute.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/layerroute.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [LayerRoute: Action-Conditioned Mixture-of-Layers Routing for Vision-Language-Action Policies](https://arxiv.org/abs/2609.06079)
@@ -112,19 +138,19 @@ Zheng Lu, Haoran Liao, Wanqi Zhong, Yunhe Ni, **Lijie Wang**, Xingjie Fan, Zhish
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">RA-L 2026</div><img src='images/rl_flight.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">RA-L 2026</div><img src='images/rl_flight.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[High-Speed Vision-Based Flight in Clutter with Safety-Shielded Reinforcement Learning](https://arxiv.org/abs/2602.08653)
+[High-Speed Vision-Based Flight in Clutter with Safety-Shielded Reinforcement Learning](https://ieeexplore.ieee.org/abstract/document/11563604)
 
 Jiarui Zhang, Chengyong Lei, Chengjiang Dai, Kenghou Hoi, **Lijie Wang**, Zhichao Han and Fei Gao
 
-[**Project**](https://arxiv.org/abs/2602.08653) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+[**Project**](https://ieeexplore.ieee.org/abstract/document/11563604) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - End-to-end high-speed safe flight based on depth map reinforcement learning.
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026 RA-L </div><img src='images/fall_recovery.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026 RA-L </div><img src='images/fall_recovery.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Agile Fall Recovery for Quadrotors with Bidirectional Thrust via Reinforcement Learning](https://ieeexplore.ieee.org/abstract/document/11743847/)
@@ -136,7 +162,7 @@ Anke Zhao, Yuhang Zhong, Kenghou Hoi, Junyu Mou, Junjie Wang, **Lijie Wang**, Ji
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Robocup SSL ETDP</div><img src='images/zjunlict2025.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Robocup SSL ETDP</div><img src='images/zjunlict2025.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [ZJUNlict Extended Team Paper for Robocup Competition in Salvador, Brazil, 2025.7](https://arxiv.org/abs/2511.01186)
