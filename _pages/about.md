@@ -83,7 +83,7 @@ Xiaoyi Zhong\*, **Lijie Wang**\*, Xieyuanli Chen, Yuxin Fan, Shuhang Ji, Kenghou
 
 [PrismWAM: Decoupling State Representations in World Action Models](https://arxiv.org/pdf/2610.26564)
 
-Tianyu Xin,\*, Wanqi Zhong,\*, Bowen Hu, Zhangchi Guo,  **Lijie Wang**, Yiming Wang, Haoran Liao, Heyang Yu, Xiaoyu Tian, Zhiding Yu, Yiming Li\†
+Tianyu Xin,\*, Wanqi Zhong,\*, Bowen Hu, Zhangchi Guo,  **Lijie Wang**, Yiming Wang, Haoran Liao, Heyang Yu, Xiaoyu Tian, Zhiding Yu, Yiming Li
 
 [**Project**](https://prism-wam.github.io/) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - Physical Representations in World-Action Models.
@@ -150,7 +150,7 @@ Jiarui Zhang, Chengyong Lei, Chengjiang Dai, Kenghou Hoi, **Lijie Wang**, Zhicha
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026 RA-L </div><img src='images/fall_recovery.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">RA-L 2026</div><img src='images/fall_recovery.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Agile Fall Recovery for Quadrotors with Bidirectional Thrust via Reinforcement Learning](https://ieeexplore.ieee.org/abstract/document/11743847/)
